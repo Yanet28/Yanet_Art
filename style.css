@@ -1,0 +1,95 @@
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f4f4f4;
+  color: #222;
+}
+
+/* Encabezado */
+header {
+  background-color: #0f0f0f;
+  color: #ffffff;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 32px;
+  letter-spacing: 2px;
+}
+
+header p {
+  margin-top: 10px;
+  font-size: 16px;
+  opacity: 0.85;
+}
+
+/* Secciones */
+section {
+  padding: 30px 20px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.intro {
+  background: #ffffff;
+  text-align: center;
+  font-size: 16px;
+}
+
+/* Galería */
+.galeria {
+  background: #ffffff;
+}
+
+.galeria h2 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.obra {
+  margin-bottom: 40px;
+  text-align: center;
+}
+
+.obra img {
+  width: 100%;
+  max-width: 420px;
+  border-radius: 6px;
+}
+
+.obra h3 {
+  margin-top: 15px;
+  font-size: 20px;
+}
+
+.precio {
+  font-weight: bold;
+  margin: 10px 0;
+}
+
+.obra a {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 10px 25px;
+  background: #000;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 4px;
+}
+
+/* Contacto */
+#contacto {
+  background: #ffffff;
+  text-align: center;
+}
+
+/* Footer */
+footer {
+  background: #0f0f0f;
+  color: #ffffff;
+  text-align: center;
+  padding: 15px;
+  font-size: 14px;
+}
