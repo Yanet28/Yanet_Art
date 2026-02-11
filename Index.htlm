@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Yanet | Artista Visual</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Yanet</h1>
+  <p>Artista visual | Pintura realista</p>
+</header>
+
+<section class="intro">
+  <p>
+    Soy una artista visual especializada en pintura realista.
+    Mis obras exploran la figura humana, la emoción y la belleza del detalle.
+  </p>
+</section>
+
+<section class="galeria">
+  <h2>Obras</h2>
+
+  <div class="obra">
+    <img src="imagenes/cuadro1.jpg" alt="Obra 1">
+    <h3>Título de la obra</h3>
+    <p>Óleo sobre lienzo · 60 x 80 cm</p>
+    <p class="precio">USD 800</p>
+    <a href="#contacto">Comprar</a>
+  </div>
+
+</section>
+
+<section id="contacto">
+  <h2>Contacto</h2>
+  <p>Para adquirir una obra o hacer un encargo:</p>
+  <p><strong>Email:</strong> tuemail@email.com</p>
+</section>
+
+<footer>
+  <p>© 2026 Yanet · Artista Visual</p>
+</footer>
+
+</body>
+</html>
